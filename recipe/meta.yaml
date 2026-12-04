@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-exporter-prometheus-remote-write" %}
-{% set version = "0.66b3" %}
+{% set version = "0.67b0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_exporter_prometheus_remote_write-{{ version }}.tar.gz
-  sha256: 3759fff982c25e2c29470a2926481d7e93d5dab0efae33179b481b74926282fb
+  sha256: c9b82f4c7d74d019f6c96f77e72aba207f714c612122be1e0bb27654e79bec54
 
 build:
   noarch: python
