@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-exporter-prometheus-remote-write
-  version: "0.67b1"
+  version: "0.67b2"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/opentelemetry-exporter-prometheus-remote-write/opentelemetry_exporter_prometheus_remote_write-${{ version }}.tar.gz
-  sha256: 01dadac1d22095632c4a8ad7888b7b29e570f6ec7db92f4be139feba8e84d1da
+  sha256: 7bf73959ceb0a3e73a380d919d21f8ecee85fd8744a97b0dc0a5a1f9747ea08b
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
